@@ -1,9 +1,6 @@
 name: "Mark and close stale issues"
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * *"
-
 jobs:
   stale:
     if: ${{ github.repository == 'deepseek-ai/DeepSeek-R1' }}
